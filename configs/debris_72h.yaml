@@ -1,0 +1,13 @@
+propagation:
+  duration_hours: 72.0
+  step_seconds: 60.0
+  gravity_model: WGS72   # must match sgp4's default — do not change to WGS84
+
+split:
+  train_frac: 0.6
+  val_frac: 0.2
+  test_frac: 0.2          # derived, chronological, never shuffled
+
+data:
+  celestrak_group: "stations"   # swap to a debris group, e.g. "iridium-33-debris" or "cosmos-2251-debris"
+  tle_cache_path: "data/raw_tles/cache.txt"
