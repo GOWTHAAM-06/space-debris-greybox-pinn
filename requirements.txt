@@ -3,6 +3,5 @@ numpy
 scipy
 matplotlib
 requests
-# Phase 2 (add next week, not needed yet):
-# torch
-# torchdiffeq
+torch
+torchdiffeq
